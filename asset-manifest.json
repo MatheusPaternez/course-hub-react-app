@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/course-hub-react-app/static/css/main.07b12e13.css",
+    "main.js": "/course-hub-react-app/static/js/main.3cc9a4b1.js",
+    "static/media/Course3.png": "/course-hub-react-app/static/media/Course3.869fa86e57a9c25f9b69.png",
+    "static/media/login-background.png": "/course-hub-react-app/static/media/login-background.41f6b2dcceb3a09290e7.png",
+    "static/media/Course1.png": "/course-hub-react-app/static/media/Course1.437441c4d75692e3087a.png",
+    "static/media/js-course-icon.png": "/course-hub-react-app/static/media/js-course-icon.437441c4d75692e3087a.png",
+    "static/media/Course2.png": "/course-hub-react-app/static/media/Course2.0f0d548c2f629126a869.png",
+    "static/media/py-course-icon.png": "/course-hub-react-app/static/media/py-course-icon.0f0d548c2f629126a869.png",
+    "static/media/uxui-course-icon.jpg": "/course-hub-react-app/static/media/uxui-course-icon.8b4d62ad68c423750eff.jpg",
+    "static/media/homepage-banner.jpg": "/course-hub-react-app/static/media/homepage-banner.6a6109fb884b037f00ac.jpg",
+    "static/media/Course6.png": "/course-hub-react-app/static/media/Course6.d9a264082f7db0aa2f8f.png",
+    "static/media/api-family-logo.png": "/course-hub-react-app/static/media/api-family-logo.73424934ef2e51031538.png",
+    "index.html": "/course-hub-react-app/index.html",
+    "main.07b12e13.css.map": "/course-hub-react-app/static/css/main.07b12e13.css.map",
+    "main.3cc9a4b1.js.map": "/course-hub-react-app/static/js/main.3cc9a4b1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.07b12e13.css",
+    "static/js/main.3cc9a4b1.js"
+  ]
+}
